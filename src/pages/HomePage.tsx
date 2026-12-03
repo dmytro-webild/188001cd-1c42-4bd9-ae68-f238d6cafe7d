@@ -31,8 +31,8 @@ export default function HomePage() {
           title="Immobilien perfekt in Szene gesetzt"
           description="High-End Fotografie, Drohnenaufnahmen, Videografie und interaktive 3D-Rundgänge für maximale Attraktivität und schnellere Verkaufserfolge."
           primaryButton={{
-            text: "Projekt anfragen",
-            href: "#contact"
+            text: "Termin buchen",
+            href: "/buchung"
           }}
           secondaryButton={{
             text: "Portfolio ansehen",

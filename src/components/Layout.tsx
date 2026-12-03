@@ -16,6 +16,10 @@ export default function Layout() {
           logoIcon={Camera}
           navItems={[
             {
+              name: "Online-Buchung",
+              href: "/buchung"
+            },
+            {
               name: "Leistungen",
               href: "/#services"
             },
@@ -33,8 +37,8 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Projekt anfragen",
-            href: "/#contact"
+            text: "Termin buchen",
+            href: "/buchung"
           }}
         />
       </header>
@@ -72,6 +76,10 @@ export default function Layout() {
             {
               title: "Navigation",
               items: [
+                {
+                  label: "Online-Buchung",
+                  href: "/buchung"
+                },
                 {
                   label: "Über uns",
                   href: "/#about"
