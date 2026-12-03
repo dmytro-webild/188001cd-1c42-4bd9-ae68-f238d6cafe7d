@@ -1,6 +1,7 @@
 import { Outlet } from "react-router-dom";
 import NavbarHairline from "@/components/navbars/NavbarHairline";
 import FooterQuietColumns from "@/components/sections/footer/FooterQuietColumns";
+import CookieBanner from "@/components/CookieBanner";
 import { Camera } from "lucide-react";
 
 export default function Layout() {
@@ -10,30 +11,30 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="glass" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarHairline
-          brand="Oineti Media Solutions"
+          brand="Oineti Photography"
           logoSrc={logoUrl}
           logoIcon={Camera}
           navItems={[
             {
               name: "Leistungen",
-              href: "#services"
+              href: "/#services"
             },
             {
               name: "Portfolio",
-              href: "#product"
+              href: "/#product"
             },
             {
               name: "Über uns",
-              href: "#about"
+              href: "/#about"
             },
             {
               name: "FAQ",
-              href: "#faq"
+              href: "/#faq"
             }
           ]}
           primaryButton={{
             text: "Projekt anfragen",
-            href: "#contact"
+            href: "/#contact"
           }}
         />
       </header>
@@ -42,50 +43,67 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterQuietColumns
-          brand="Oineti Media Solutions"
+          brand="Oineti Photography"
           logoSrc={logoUrl}
           brandIcon={Camera}
-          description="Hochwertige Immobilienfotos, Videos, Luftaufnahmen und 3D-Rundgänge aus Perg für eine überzeugende Vermarktung."
+          description="High-End Immobilienfotografie, Architekturaufnahmen, Drohnenvideos und 3D-Rundgänge aus Perg in Österreich."
           columns={[
             {
               title: "Leistungen",
               items: [
                 {
                   label: "Immobilienfotografie",
-                  href: "#services"
+                  href: "/#services"
                 },
                 {
                   label: "Drohnenaufnahmen",
-                  href: "#services"
+                  href: "/#services"
                 },
                 {
                   label: "3D-Rundgänge",
-                  href: "#services"
+                  href: "/#services"
                 },
                 {
                   label: "Virtual Staging",
-                  href: "#services"
+                  href: "/#services"
                 }
               ]
             },
             {
-              title: "Unternehmen",
+              title: "Navigation",
               items: [
                 {
-                  label: "Über Emre Cavuslu",
-                  href: "#about"
+                  label: "Über uns",
+                  href: "/#about"
                 },
                 {
-                  label: "Projekt-Einblicke",
-                  href: "#product"
+                  label: "Portfolio",
+                  href: "/#product"
                 },
                 {
                   label: "Häufige Fragen",
-                  href: "#faq"
+                  href: "/#faq"
                 },
                 {
                   label: "Kontakt",
-                  href: "#contact"
+                  href: "/#contact"
+                }
+              ]
+            },
+            {
+              title: "Rechtliches",
+              items: [
+                {
+                  label: "Impressum",
+                  href: "/impressum"
+                },
+                {
+                  label: "Datenschutz",
+                  href: "/datenschutz"
+                },
+                {
+                  label: "Cookie-Einstellungen",
+                  href: "#cookie-settings"
                 }
               ]
             },
@@ -94,10 +112,10 @@ export default function Layout() {
               items: [
                 {
                   label: "Auhof 24, 4320 Perg",
-                  href: "#contact"
+                  href: "/#contact"
                 },
                 {
-                  label: "0676 4641053",
+                  label: "+43 676 4641053",
                   href: "tel:06764641053"
                 },
                 {
@@ -107,9 +125,10 @@ export default function Layout() {
               ]
             }
           ]}
-          copyright="© 2026 Oineti Media Solutions. Alle Rechte vorbehalten."
+          copyright="© 2026 Oineti Photography (Inh. Emre Cavuslu). Alle Rechte vorbehalten. Rechtstexte vor Veröffentlichung zu prüfen."
         />
       </footer>
+      <CookieBanner />
     </div>
   );
 }
