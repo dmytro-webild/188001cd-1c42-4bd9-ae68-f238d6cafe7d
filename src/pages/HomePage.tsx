@@ -39,36 +39,36 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "photo://luxury villa living room architecture photography",
-              imageAlt: "Exklusive Villa Innenaufnahme Architekturfotografie"
+              imageSrc: "https://img.b2bpic.net/free-photo/living-room-with-large-blue-sofa-large-coffee-table-with-large-window-that-says-room-is-decorated-with-large-plant_123827-23873.jpg",
+              imageAlt: "A living room with a large blue sofa and a large coffee table with a large window that saysthe room is decorated with a "
             },
             {
-              imageSrc: "photo://modern architectural house exterior evening lighting",
-              imageAlt: "Moderne Architektur Außenaufnahme Dämmerung"
+              imageSrc: "https://img.b2bpic.net/free-photo/string-lights-sunset_23-2148232006.jpg",
+              imageAlt: "String of lights on a sunset"
             },
             {
-              imageSrc: "photo://luxury penthouse terrace view pool",
-              imageAlt: "Luxuriöse Penthouse Terrasse mit Ausblick"
+              imageSrc: "https://img.b2bpic.net/free-photo/outdoor-swimming-pool_1203-2681.jpg",
+              imageAlt: "Outdoor swimming pool"
             },
             {
-              imageSrc: "photo://minimalist luxury kitchen interior photography",
-              imageAlt: "Minimalistische Luxusküche Innenaufnahme"
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-dark-kitchen-cabinets-with-wooden-countertop-elegant-furniture-with-gold-handles-plant_169016-72073.jpg",
+              imageAlt: "Modern dark kitchen cabinets with wooden countertop elegant furniture with gold handles and plant"
             },
             {
-              imageSrc: "photo://aerial drone photo luxury real estate estate",
-              imageAlt: "Drohnenluftaufnahme einer Luxusimmobilie"
+              imageSrc: "https://img.b2bpic.net/free-photo/drone-photography-beautiful-green-fields-countryside-sunny-day_181624-21665.jpg",
+              imageAlt: "Drone photography of beautiful green fields of the countryside on a sunny day"
             },
             {
-              imageSrc: "photo://modern minimalist bedroom interior architecture",
-              imageAlt: "Moderne Architektur Schlafzimmer"
+              imageSrc: "https://img.b2bpic.net/free-photo/house-plants-by-mattress-floor_53876-105820.jpg",
+              imageAlt: "House plants by a mattress on the floor"
             },
             {
-              imageSrc: "photo://contemporary dining room open space luxury home",
-              imageAlt: "Moderner offener Essbereich Luxushaus"
+              imageSrc: "https://img.b2bpic.net/free-photo/elegant-dining-room-interior-with-modern-furniture_23-2151978966.jpg",
+              imageAlt: "Elegant dining room interior with modern furniture"
             },
             {
-              imageSrc: "photo://modern bathroom marble luxury design photography",
-              imageAlt: "Marmor Luxusbadezimmer Fotografie"
+              imageSrc: "https://img.b2bpic.net/free-photo/bathtub-modern-interior-apartment-hotel_1203-5188.jpg",
+              imageAlt: "bathtub modern interior apartment hotel"
             }
           ]}
         />
@@ -109,7 +109,7 @@ export default function HomePage() {
             {
               title: "High-End Immobilienfotografie",
               description: "Optimal ausgeleuchtete Innen- und Außenaufnahmen mit perfekten Blickwinkeln und natürlicher Dynamik.",
-              imageSrc: "photo://modern luxury interior photography living room",
+              imageSrc: "https://img.b2bpic.net/free-photo/wall-view-photo-frame-as-interior-decoration-generative-ai_191095-505.jpg",
               button: {
                 text: "Projekt anfragen",
                 href: "#contact"
@@ -118,7 +118,7 @@ export default function HomePage() {
             {
               title: "Drohnenaufnahmen & Immobilienvideos",
               description: "Eindrucksvolle Luftaufnahmen und кинематоgrafische Videos zeigen Lage, Grundstück und Gesamtbild aus der Vogelperspektive.",
-              imageSrc: "photo://aerial drone photography modern luxury villa pool",
+              imageSrc: "https://img.b2bpic.net/free-photo/caucasian-handsome-bearded-brutal-man-enjoying-sunset-view-bangkok-city-from-high-floor_343596-12.jpg",
               button: {
                 text: "Portfolio ansehen",
                 href: "#product"
@@ -127,7 +127,7 @@ export default function HomePage() {
             {
               title: "3D-Rundgänge & Virtual Staging",
               description: "Virtuelle Touren und fotorealistische digitale Möblierung lassen leere Räume in exklusivem Glanz erstrahlen.",
-              imageSrc: "photo://modern virtual staging empty room furniture architecture",
+              imageSrc: "https://img.b2bpic.net/free-photo/empty-room-background-with-copy-space_1194-639893.jpg",
               button: {
                 text: "Jetzt anfragen",
                 href: "#contact"
@@ -147,36 +147,36 @@ export default function HomePage() {
               icon: Camera,
               title: "Exklusive Architektenvilla",
               description: "Stimmungsvolle Abendaufnahme bei perfekter Architekturbeleuchtung.",
-              imageSrc: "photo://modern luxury villa exterior illuminated at twilight",
-              imageAlt: "Exklusive Architektenvilla bei Abendbeleuchtung"
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-commercial-building-exterior-night-with-architectural-lighting_84443-74857.jpg",
+              imageAlt: "modern luxury villa exterior illuminated at twilight"
             },
             {
               icon: Image,
               title: "Lichtdurchfluteter Wohnbereich",
               description: "Helle Innenraumfotografie mit natürlichem Tageslicht und klarer Linienführung.",
-              imageSrc: "photo://bright spacious modern living room design architecture",
-              imageAlt: "Lichtdurchfluteter Wohnbereich Architekturfotografie"
+              imageSrc: "https://img.b2bpic.net/free-photo/bangkok-thailand-august-12-2016-beautiful-luxury-living-room_1203-2722.jpg",
+              imageAlt: "BANGKOK, THAILAND - AUGUST 12 2016: Beautiful luxury living room"
             },
             {
               icon: Sparkles,
               title: "Fotorealistisches Virtual Staging",
               description: "Digitale Möblierung im modernen skandinavisch-luxuriösen Stil.",
-              imageSrc: "photo://styled modern interior luxury apartment living room",
-              imageAlt: "Virtual Staging modern moliertes Apartment"
+              imageSrc: "https://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",
+              imageAlt: "Modern spacious room with large panoramic window"
             },
             {
               icon: Video,
               title: "Interaktiver 3D-Rundgang",
               description: "Virtuelle Besichtigung für maximale Kaufentscheidung im Voraus.",
-              imageSrc: "photo://modern interior design open space kitchen dining",
-              imageAlt: "Virtueller 3D Rundgang Innenansicht"
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-kitchen-interior-design_23-2150976621.jpg",
+              imageAlt: "Beautiful kitchen interior design"
             },
             {
               icon: Building,
               title: "Drohnen-Luftaufnahme",
               description: "Detailreiche Übersicht über Grundstück, Poolbereich und Landschaft.",
-              imageSrc: "photo://aerial view modern mansion pool garden drone photo",
-              imageAlt: "Drohnen-Luftaufnahme Anwesen mit Pool"
+              imageSrc: "https://img.b2bpic.net/free-photo/view-city-with-apartment-buildings-green-vegetation_23-2150439343.jpg",
+              imageAlt: "View of city with apartment buildings and green vegetation"
             }
           ]}
         />
@@ -285,8 +285,8 @@ export default function HomePage() {
           }}
           note="Wir melden uns verlässlich innerhalb von 24 Stunden mit einem maßgeschneiderten Angebot."
           successText="Vielen Dank für Ihre Anfrage! Wir melden uns in Kürze bei Ihnen."
-          imageSrc="photo://luxurious villa architecture interior design photography"
-          imageAlt="Exklusiver Raum Innenaufnahme Fotografie"
+          imageSrc="https://img.b2bpic.net/free-photo/young-black-woman-fills-out-document_641386-1224.jpg"
+          imageAlt="young black woman fills out a document"
           sendingText="Anfrage wird gesendet..."
           errorText="Fehler beim Senden. Bitte versuchen Sie es erneut oder rufen Sie uns direkt an."
         />
