@@ -4,11 +4,14 @@ import FooterQuietColumns from "@/components/sections/footer/FooterQuietColumns"
 import { Camera } from "lucide-react";
 
 export default function Layout() {
+  const logoUrl = "https://storage.googleapis.com/webild/users/user_3FQ53lLs0imSZlI88jfryiabLVJ/uploaded-1796256734590-xng44ezn.png";
+
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="glass" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarHairline
           brand="Oineti Media Solutions"
+          logoSrc={logoUrl}
           logoIcon={Camera}
           navItems={[
             {
@@ -40,6 +43,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterQuietColumns
           brand="Oineti Media Solutions"
+          logoSrc={logoUrl}
           brandIcon={Camera}
           description="Hochwertige Immobilienfotos, Videos, Luftaufnahmen und 3D-Rundgänge aus Perg für eine überzeugende Vermarktung."
           columns={[
