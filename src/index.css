@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Onest:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,14 +9,14 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #0f5476;
-  --primary-cta-text: #ffffff;
-  --secondary-cta: #e5e9e4;
-  --secondary-cta-text: #0f120f;
-  --background-accent: #0f5476;
+  --primary-cta: #141312;
+  --primary-cta-text: #fcfaf7;
+  --secondary-cta: #efe8dd;
+  --secondary-cta-text: #141312;
+  --background-accent: #141312;
 
-  --background: #f2f4f1;
-  --foreground: #0f120f;
+  --background: #faf7f2;
+  --foreground: #141312;
   --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -25,28 +25,28 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #eaeee9;
-  --muted-foreground: #535a53;
+  --muted: #efe8de;
+  --muted-foreground: #666159;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
-  --deep: #ffffff;
-  --deep-foreground: #0f120f;
-  --destructive: #ff6b6b;
-  --destructive-foreground: #050605;
-  --border: #d2d8d1;
-  --input: #212221;
+  --deep: #141312;
+  --deep-foreground: #faf7f2;
+  --destructive: #d94e4e;
+  --destructive-foreground: #ffffff;
+  --border: #e0d7c9;
+  --input: #141312;
   --ring: var(--primary-cta);
 
-  --strand-tint: #ab3fd6;
+  --strand-tint: #c2ab87;
 
-  --font-heading: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-label: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-accent: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --font-accent: "Playfair Display", Georgia, serif;
   --heading-weight: 500;
-  --heading-tracking: -0.035em;
-  --heading-leading: 1.08;
-  --text-display: clamp(2.875rem, 2.5rem + 1.6vw, 3.875rem);
+  --heading-tracking: -0.02em;
+  --heading-leading: 1.15;
+  --text-display: clamp(2.875rem, 2.5rem + 1.6vw, 4rem);
   --text-h1: clamp(2.45rem, 2.24rem + 0.98vw, 3.25rem);
   --text-h2: clamp(1.75rem, 1.65rem + 0.45vw, 2.25rem);
   --text-h3: clamp(1.1875rem, 1.12rem + 0.3vw, 1.375rem);
@@ -54,7 +54,7 @@
   --text-body: 1rem;
   --text-small: 0.875rem;
   --text-label: 0.75rem;
-  --label-tracking: 0.06em;
+  --label-tracking: 0.08em;
   --label-case: uppercase;
 
   --gutter: clamp(1rem, 0.4rem + 2.2vw, 2.25rem);

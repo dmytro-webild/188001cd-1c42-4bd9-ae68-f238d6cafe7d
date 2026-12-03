@@ -12,12 +12,10 @@ import { Briefcase, Building, Building2, Camera, Home, Image, Sparkles, Video } 
 export default function HomePage() {
   return (
     <>
-      <StrandField
-
-      />
+      <StrandField />
 
       <LoaderStrandRing
-        brand="Oineti Media Solutions"
+        brand="Oineti Photography"
         introDelay={1.4}
       />
 
@@ -25,12 +23,12 @@ export default function HomePage() {
         <HeroBadgeCentered
           introDelay={1.4}
           badge={{
-            label: "Neu",
-            text: "Virtuelle 3D-Rundgänge aus Perg",
+            label: "Exklusiv",
+            text: "Virtuelle 3D-Rundgänge & High-End Fotografie in Österreich",
             href: "#services"
           }}
-          title="Immobilien perfekt präsentiert"
-          description="Hochwertige Fotos, Videos, Drohnenaufnahmen und 3D-Rundgänge für maximale Attraktivität Ihrer Objekte."
+          title="Immobilien perfekt in Szene gesetzt"
+          description="High-End Fotografie, Drohnenaufnahmen, Videografie und interaktive 3D-Rundgänge für maximale Attraktivität und schnellere Verkaufserfolge."
           primaryButton={{
             text: "Projekt anfragen",
             href: "#contact"
@@ -41,36 +39,36 @@ export default function HomePage() {
           }}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/kitchen-cabinet-with-led-lighting-dark-front-modern-style-atmospheric-minimalism_169016-72172.jpg",
-              imageAlt: "modern kitchen cabinet with lighting"
+              imageSrc: "photo://luxury villa living room architecture photography",
+              imageAlt: "Exklusive Villa Innenaufnahme Architekturfotografie"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/view-decoration-chairs-terrace-house_1203-4657.jpg",
-              imageAlt: "balcony with wooden chairs and table"
+              imageSrc: "photo://modern architectural house exterior evening lighting",
+              imageAlt: "Moderne Architektur Außenaufnahme Dämmerung"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/looking-up-through-history-elegant-staircase-old-building_169016-69867.jpg",
-              imageAlt: "looking up at elegant staircase"
+              imageSrc: "photo://luxury penthouse terrace view pool",
+              imageAlt: "Luxuriöse Penthouse Terrasse mit Ausblick"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-villa-with-swimming-pool-blue-sky_23-2151974386.jpg",
-              imageAlt: "modern villa with swimming pool"
+              imageSrc: "photo://minimalist luxury kitchen interior photography",
+              imageAlt: "Minimalistische Luxusküche Innenaufnahme"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/architectural-reflection-modern-white-building-pool_23-2151993725.jpg",
-              imageAlt: "modern white building with pool"
+              imageSrc: "photo://aerial drone photo luxury real estate estate",
+              imageAlt: "Drohnenluftaufnahme einer Luxusimmobilie"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/comfortable-pillow-sofa-decoration-outdoor-balcony_74190-2421.jpg",
-              imageAlt: "comfortable sofa on a balcony"
+              imageSrc: "photo://modern minimalist bedroom interior architecture",
+              imageAlt: "Moderne Architektur Schlafzimmer"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/full-shot-woman-playing-with-her-phone_23-2150455239.jpg",
-              imageAlt: "Full shot woman playing with her phone"
+              imageSrc: "photo://contemporary dining room open space luxury home",
+              imageAlt: "Moderner offener Essbereich Luxushaus"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/demodern-kitchen-interior-design_23-2150771961.jpg",
-              imageAlt: "Demodern kitchen interior design"
+              imageSrc: "photo://modern bathroom marble luxury design photography",
+              imageAlt: "Marmor Luxusbadezimmer Fotografie"
             }
           ]}
         />
@@ -78,26 +76,26 @@ export default function HomePage() {
 
       <div id="about" data-webild-section="AboutCompareLists" data-webild-section-id="AboutCompareLists-1" data-section="about">
         <AboutCompareLists
-          tag="Warum Oineti"
-          title="Herkömmliche Fotos reichen nicht."
-          titleMuted="So verkaufen Sie Ihre Immobilie schneller."
-          otherTitle="Standard-Fotos"
+          tag="Warum Oineti Photography"
+          title="Standardfotos reichen nicht mehr aus."
+          titleMuted="So verkaufen Sie Ihre Objekte schneller und zu höheren Preisen."
+          otherTitle="Standard-Präsentation"
           otherItems={[
-            "Dunkle und unscharfe Handyfotos",
-            "Lange Standzeiten beim Immobilienverkauf",
+            "Dunkle, unscharfe Smartphone-Fotos",
+            "Lange Standzeiten am Immobilienmarkt",
             "Keine virtuellen 3D-Rundgänge vorhanden",
-            "Fehlende Luftaufnahmen der Umgebung",
-            "Geringes Interesse potenzieller Käufer"
+            "Fehlende Luftaufnahmen von Grundstück & Umgebung",
+            "Geringe Resonanz bei kaufkräftigen Interessenten"
           ]}
-          brandName="Oineti Media Solutions"
+          brandName="Oineti Photography"
           brandIcon={Camera}
           brandLogo="https://storage.googleapis.com/webild/users/user_3FQ53lLs0imSZlI88jfryiabLVJ/uploaded-1796256734590-xng44ezn.png"
           items={[
-            "Gestochen scharfe Fotografie und Video",
-            "Schnellerer Verkaufserfolg in Perg",
-            "Interaktive 3D-Tour und Virtual Staging",
-            "Beeindruckende Drohnenaufnahmen aus der Luft",
-            "Persönliche Betreuung durch Emre Cavuslu"
+            "Gestochen scharfe High-End Architekturfotografie",
+            "Höhere Verkaufschancen & schnellere Abwicklung",
+            "Interaktive 3D-Rundgänge & fotorealistisches Virtual Staging",
+            "Beeindruckende Perspektiven durch Drohnenluftaufnahmen",
+            "Persönliche Betreuung durch Emre Cavuslu in Österreich"
           ]}
         />
       </div>
@@ -105,33 +103,33 @@ export default function HomePage() {
       <div id="services" data-webild-section="FeaturesStackedGlass" data-webild-section-id="FeaturesStackedGlass-1" data-section="services" data-scene>
         <FeaturesStackedGlass
           tag="Leistungen"
-          title="Visuelle Medien"
-          titleMuted="für Ihre Objekte."
+          title="Visuelle Perfektion"
+          titleMuted="für anspruchsvolle Immobilien."
           items={[
             {
-              title: "Professionelle Fotos",
-              description: "Ausgeleuchtete Innen- und Außenaufnahmen im besten Licht für erstklassige Objektpräsentationen.",
-              imageSrc: "https://img.b2bpic.net/free-photo/minimalist-kitchen-interior-design_23-2151008683.jpg",
+              title: "High-End Immobilienfotografie",
+              description: "Optimal ausgeleuchtete Innen- und Außenaufnahmen mit perfekten Blickwinkeln und natürlicher Dynamik.",
+              imageSrc: "photo://modern luxury interior photography living room",
               button: {
                 text: "Projekt anfragen",
                 href: "#contact"
               }
             },
             {
-              title: "Luftaufnahmen & Videos",
-              description: "Beeindruckende Perspektiven aus der Luft zeigen Nachbarschaft, Grundstücksgrenzen und die gesamte Lage.",
-              imageSrc: "https://img.b2bpic.net/free-photo/caucasian-handsome-bearded-brutal-man-enjoying-sunset-view-bangkok-city-from-high-floor_343596-12.jpg",
+              title: "Drohnenaufnahmen & Immobilienvideos",
+              description: "Eindrucksvolle Luftaufnahmen und кинематоgrafische Videos zeigen Lage, Grundstück und Gesamtbild aus der Vogelperspektive.",
+              imageSrc: "photo://aerial drone photography modern luxury villa pool",
               button: {
-                text: "Mehr erfahren",
+                text: "Portfolio ansehen",
                 href: "#product"
               }
             },
             {
-              title: "Virtual Staging & 3D",
-              description: "Digitale Möbel und interaktive 3D-Rundgänge verwandeln leere Objekte in überzeugende Wohnträume.",
-              imageSrc: "https://img.b2bpic.net/free-photo/fashionable-young-woman-wearing-socks-reading-book-home_23-2147975226.jpg",
+              title: "3D-Rundgänge & Virtual Staging",
+              description: "Virtuelle Touren und fotorealistische digitale Möblierung lassen leere Räume in exklusivem Glanz erstrahlen.",
+              imageSrc: "photo://modern virtual staging empty room furniture architecture",
               button: {
-                text: "Projekt anfragen",
+                text: "Jetzt anfragen",
                 href: "#contact"
               }
             }
@@ -142,43 +140,43 @@ export default function HomePage() {
       <div id="product" data-webild-section="GalleryGlassScroll" data-webild-section-id="GalleryGlassScroll-1" data-section="product" data-scene>
         <GalleryGlassScroll
           tag="Portfolio"
-          title="Einblicke in"
-          titleMuted="unsere Projekte"
+          title="Einblicke in unsere"
+          titleMuted="aktuellen Immobilienprojekte"
           items={[
             {
               icon: Camera,
-              title: "Architektenvilla",
-              description: "Eindrucksvolle Außenaufnahme bei stimmungsvoller Dämmerung.",
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-commercial-building-exterior-night-with-architectural-lighting_84443-74857.jpg",
-              imageAlt: "Modern Commercial Building Exterior at Night with Architectural Lighting"
+              title: "Exklusive Architektenvilla",
+              description: "Stimmungsvolle Abendaufnahme bei perfekter Architekturbeleuchtung.",
+              imageSrc: "photo://modern luxury villa exterior illuminated at twilight",
+              imageAlt: "Exklusive Architektenvilla bei Abendbeleuchtung"
             },
             {
               icon: Image,
-              title: "Offener Wohnbereich",
-              description: "Helle Innenraumfotografie mit natürlichem Tageslicht.",
-              imageSrc: "https://img.b2bpic.net/free-photo/lovely-girl-reading-book-bed_23-2147896551.jpg",
-              imageAlt: "Lovely girl reading book on bed"
+              title: "Lichtdurchfluteter Wohnbereich",
+              description: "Helle Innenraumfotografie mit natürlichem Tageslicht und klarer Linienführung.",
+              imageSrc: "photo://bright spacious modern living room design architecture",
+              imageAlt: "Lichtdurchfluteter Wohnbereich Architekturfotografie"
             },
             {
               icon: Sparkles,
-              title: "Virtual Staging",
-              description: "Fotorealistische digitale Möblierung für unmöblierte Räume.",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-kitchen-interior-design_23-2150976527.jpg",
-              imageAlt: "Beautiful kitchen interior design"
+              title: "Fotorealistisches Virtual Staging",
+              description: "Digitale Möblierung im modernen skandinavisch-luxuriösen Stil.",
+              imageSrc: "photo://styled modern interior luxury apartment living room",
+              imageAlt: "Virtual Staging modern moliertes Apartment"
             },
             {
               icon: Video,
-              title: "3D-Rundgang",
-              description: "Interaktives virtuelles Raumerlebnis für Käufer.",
-              imageSrc: "https://img.b2bpic.net/free-photo/friends-having-fun-together_23-2149306379.jpg",
-              imageAlt: "Friends having fun together"
+              title: "Interaktiver 3D-Rundgang",
+              description: "Virtuelle Besichtigung für maximale Kaufentscheidung im Voraus.",
+              imageSrc: "photo://modern interior design open space kitchen dining",
+              imageAlt: "Virtueller 3D Rundgang Innenansicht"
             },
             {
               icon: Building,
-              title: "Luftaufnahmen",
-              description: "Detailreiche Drohnenperspektiven für Gewerbeobjekte.",
-              imageSrc: "https://img.b2bpic.net/free-photo/vertical-low-angle-shot-apartment-building-with-balconies_181624-33175.jpg",
-              imageAlt: "Vertical low angle shot of an apartment building with balconies"
+              title: "Drohnen-Luftaufnahme",
+              description: "Detailreiche Übersicht über Grundstück, Poolbereich und Landschaft.",
+              imageSrc: "photo://aerial view modern mansion pool garden drone photo",
+              imageAlt: "Drohnen-Luftaufnahme Anwesen mit Pool"
             }
           ]}
         />
@@ -186,40 +184,40 @@ export default function HomePage() {
 
       <div id="testimonial" data-webild-section="TestimonialLogoCarousel" data-webild-section-id="TestimonialLogoCarousel-1" data-section="testimonial">
         <TestimonialLogoCarousel
-          tag="Kundenstimmen"
-          title="Das sagen Makler"
-          titleMuted="und Eigentümer."
+          tag="Referenzen"
+          title="Das sagen Makler,"
+          titleMuted="Bauträger und Eigentümer."
           secondaryButton={{
             text: "Anfrage senden",
             href: "#contact"
           }}
           testimonials={[
             {
-              quote: "Die Drohnenaufnahmen und 3D-Rundgänge von Oineti haben den Verkauf unserer Immobilie spürbar beschleunigt. Hervorragende Qualität aus Perg.",
+              quote: "Die Drohnenaufnahmen und 3D-Rundgänge von Oineti Photography haben den Verkaufsprozess unserer Objekte drastisch verkürzt. Erstklassige Qualität!",
               name: "Miriam Wagner",
               role: "Immobilienmaklerin",
-              company: "Wagner Immo",
+              company: "Wagner Real Estate",
               icon: Building
             },
             {
-              quote: "Gestochen scharfe Immobilienfotos und ein professionelles Video. Emre Cavuslu liefert pünktlich und extrem zuverlässig.",
+              quote: "Gestochen scharfe Immobilienfotos und makellose Videos. Emre Cavuslu arbeitet absolut pünktlich, hochprofessionell und zuverlässig.",
               name: "Lukas Hoffmann",
               role: "Bauträger",
-              company: "Hoffmann Bau",
+              company: "Hoffmann Bau Austria",
               icon: Building2
             },
             {
-              quote: "Dank des Virtual Stagings wirkten die Räume unseres Hauses sofort einladend. Wir hatten innerhalb weniger Tage qualifizierte Kaufinteressenten.",
+              quote: "Durch das Virtual Staging wirkten die unmöblierten Räume sofort wohnlich. Wir hatten innerhalb einer Woche den passenden Käufer.",
               name: "Lisa Müller",
               role: "Privateigentümerin",
-              company: "Privatverkauf",
+              company: "Privatverkauf Perg",
               icon: Home
             },
             {
-              quote: "Oineti Media Solutions liefert erstklassige Medien für unsere Exposés. Die Zusammenarbeit verläuft unkompliziert und flexibel.",
+              quote: "Oineti Photography liefert die beeindruckendsten Exposé-Medien in der Region. Perfekte Zusammenarbeit von A bis Z.",
               name: "Felix Schmidt",
               role: "Immobilienberater",
-              company: "Schmidt Immo",
+              company: "Schmidt & Partner Immo",
               icon: Briefcase
             }
           ]}
@@ -237,28 +235,28 @@ export default function HomePage() {
           titleMuted="auf einen Blick"
           items={[
             {
-              title: "Wie buche ich ein Foto- oder Videoshooting?",
-              description: "Melden Sie sich direkt telefonisch unter 0676 4641053 oder per Mail an info@oineti.com für eine Termin-Absprache."
+              title: "Wie buche ich ein Fotosegment oder Videoshooting?",
+              description: "Kontaktieren Sie uns direkt telefonisch unter +43 676 4641053 oder per E-Mail an info@oineti.com für eine unverbindliche Erstberatung."
             },
             {
               title: "Wann finden die Aufnahmen statt?",
-              description: "Unsere Einsatzzeiten stimmen wir individuell auf Ihre Immobilie und das beste Licht vor Ort ab."
+              description: "Wir wählen den Aufnahmezeitpunkt sorgfältig nach den optimalen Licht- und Sonnenverhältnissen für Ihr Objekt aus."
             },
             {
               title: "Wie schnell erhalte ich die fertigen Medien?",
-              description: "Die bearbeiteten Fotos und Videos stehen Ihnen nach dem Shooting zeitnah als digitaler Download bereit."
+              description: "Die professionell bearbeiteten Fotos und Videos stehen Ihnen in der Regel innerhalb von 24 bis 48 Stunden als hochauflösender Download bereit."
             },
             {
-              title: "Bieten Sie auch 3D-Rundgänge an?",
-              description: "Ja, wir bieten Virtual Staging und 3D-Rundgänge für eine optimale Präsentation Ihrer Räume an."
+              title: "Was beinhaltet der 3D-Rundgang & Virtual Staging?",
+              description: "Wir erstellen ein vollständiges virtuelles Modell der Immobilie, das Kunden interaktiv am PC oder Smartphone durchschreiten können."
             },
             {
-              title: "In welcher Region sind Sie im Einsatz?",
-              description: "Wir betreuen Objekte in Perg und der Region sowie nach Vereinbarung auch darüber hinaus."
+              title: "In welchen Regionen sind Sie tätig?",
+              description: "Unser Schwerpunkt liegt in Perg, Oberösterreich und ganz Österreich. Auf Anfrage betreuen wir auch internationale Projekte."
             },
             {
-              title: "Wie bereite ich die Immobilie vor?",
-              description: "Das Objekt sollte aufgeräumt sein. Vorab senden wir Ihnen dazu gerne eine kurze Checkliste."
+              title: "Wie bereite ich die Immobilie auf das Shooting vor?",
+              description: "Die Räume sollten sauber, aufgeräumt und entpersonalisiert sein. Vorab senden wir Ihnen gerne unsere Vorbereitungs-Checkliste."
             }
           ]}
         />
@@ -267,30 +265,30 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactFormGlassPhoto" data-webild-section-id="ContactFormGlassPhoto-1" data-section="contact">
         <ContactFormGlassPhoto
           title="Projekt anfragen,"
-          titleMuted="wir setzen Objekte in Szene."
+          titleMuted="wir setzen Ihre Immobilie perfekt in Szene."
           labels={{
             firstName: "Vorname",
             lastName: "Nachname",
-            email: "E-Mail",
-            company: "Unternehmen",
-            message: "Ihre Nachricht"
+            email: "E-Mail-Adresse",
+            company: "Unternehmen / Maklerbüro",
+            message: "Ihre Nachricht oder Angaben zum Objekt"
           }}
           placeholders={{
             firstName: "Maximilian",
             lastName: "Muster",
             email: "info@oineti.com",
-            company: "Muster Immobilien",
-            message: "Welche Medien benötigen Sie für Ihre Immobilie?"
+            company: "Muster Immobilien GmbH",
+            message: "Welche Medien (Fotos, Video, Drohne, 3D) benötigen Sie für Ihre Immobilie?"
           }}
           primaryButton={{
             text: "Anfrage senden"
           }}
-          note="Wir antworten innerhalb von 24 Stunden persönlich auf Ihre Anfrage."
-          successText="Vielen Dank. Wir melden uns umgehend bei Ihnen zurück."
-          imageSrc="https://img.b2bpic.net/free-photo/elegant-minimal-interior-design_23-2151913249.jpg"
-          imageAlt="Elegant minimal interior design"
-          sendingText="Wird gesendet..."
-          errorText="Fehler beim Senden. Bitte erneut versuchen."
+          note="Wir melden uns verlässlich innerhalb von 24 Stunden mit einem maßgeschneiderten Angebot."
+          successText="Vielen Dank für Ihre Anfrage! Wir melden uns in Kürze bei Ihnen."
+          imageSrc="photo://luxurious villa architecture interior design photography"
+          imageAlt="Exklusiver Raum Innenaufnahme Fotografie"
+          sendingText="Anfrage wird gesendet..."
+          errorText="Fehler beim Senden. Bitte versuchen Sie es erneut oder rufen Sie uns direkt an."
         />
       </div>
     </>

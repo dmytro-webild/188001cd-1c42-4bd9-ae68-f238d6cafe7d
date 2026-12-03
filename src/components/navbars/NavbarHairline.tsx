@@ -69,7 +69,7 @@ const NavbarHairline = ({
         )}
       >
         <div className="mx-auto flex h-full w-[var(--container)] items-center justify-between gap-4">
-          <a href="#" className="flex min-w-0 shrink-0 items-center gap-2 min-[94.5rem]:flex-1">
+          <a href="#" className="flex min-w-0 shrink-0 items-center gap-2 lg:flex-1">
             {logoSrc ? (
               <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-8 md:h-9 w-auto max-w-[12rem] object-contain" />
             ) : (
@@ -83,7 +83,7 @@ const NavbarHairline = ({
           </a>
 
           {navItems.length > 0 && (
-            <ul className="hidden items-center gap-6 min-[94.5rem]:flex">
+            <ul className="hidden items-center gap-6 lg:flex">
               {navItems.map((item, i) => (
                 <li key={`${i}-${item.href}`}>
                   <a href={item.href} className="whitespace-nowrap text-[length:var(--text-small)] leading-none text-foreground/85 transition-colors duration-300 hover:text-foreground">
@@ -94,9 +94,9 @@ const NavbarHairline = ({
             </ul>
           )}
 
-          <div className="flex shrink-0 items-center justify-end gap-4 min-[94.5rem]:flex-1">
+          <div className="flex shrink-0 items-center justify-end gap-4 lg:flex-1">
             {textLink && (
-              <a href={textLink.href} className="hidden whitespace-nowrap text-[length:var(--text-small)] leading-none text-foreground/85 transition-colors duration-300 hover:text-foreground min-[94.5rem]:block">
+              <a href={textLink.href} className="hidden whitespace-nowrap text-[length:var(--text-small)] leading-none text-foreground/85 transition-colors duration-300 hover:text-foreground lg:block">
                 {textLink.text}
               </a>
             )}
@@ -110,7 +110,7 @@ const NavbarHairline = ({
               aria-expanded={open}
               aria-label={open ? closeText : menuText}
               onClick={() => setOpen((value) => !value)}
-              className="btn-secondary relative flex size-11 items-center justify-center rounded-[var(--radius-button)] min-[94.5rem]:hidden"
+              className="btn-secondary relative flex size-11 items-center justify-center rounded-[var(--radius-button)] lg:hidden"
             >
               <div aria-hidden="true" className={cn("absolute h-px w-4 bg-current transition-transform duration-300", open ? "rotate-45" : "-translate-y-[0.1875rem]")} />
               <div aria-hidden="true" className={cn("absolute h-px w-4 bg-current transition-transform duration-300", open ? "-rotate-45" : "translate-y-[0.1875rem]")} />
