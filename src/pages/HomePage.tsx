@@ -118,7 +118,7 @@ export default function HomePage() {
             {
               title: "Drohnenaufnahmen & Immobilienvideos",
               description: "Eindrucksvolle Luftaufnahmen und кинематоgrafische Videos zeigen Lage, Grundstück und Gesamtbild aus der Vogelperspektive.",
-              imageSrc: "https://img.b2bpic.net/free-photo/caucasian-handsome-bearded-brutal-man-enjoying-sunset-view-bangkok-city-from-high-floor_343596-12.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/ai-generated-modern-styled-entryway_23-2150692157.jpg",
               button: {
                 text: "Portfolio ansehen",
                 href: "#product"
