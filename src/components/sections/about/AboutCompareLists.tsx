@@ -15,6 +15,7 @@ type AboutCompareListsProps = {
   otherItems?: string[];
   brandName?: string;
   brandIcon?: LucideIcon;
+  brandLogo?: string;
   items?: string[];
   ariaLabel?: string;
   className?: string;
@@ -34,6 +35,7 @@ const AboutCompareLists = ({
   ],
   brandName = "Our way",
   brandIcon: BrandIcon = Sparkles,
+  brandLogo,
   items = [
     "Every tool connected in one flow",
     "Repetitive work handled for you",
@@ -70,10 +72,16 @@ const AboutCompareLists = ({
           </div>
           <div className="kit-card flex flex-col gap-6 p-6 lg:p-8">
             <div className="flex items-center gap-3">
-              <div className="flex size-7 shrink-0 items-center justify-center rounded-[0.375rem] bg-foreground text-background">
-                <BrandIcon className="size-4" strokeWidth={2} aria-hidden />
-              </div>
-              <h3 className="text-[length:var(--text-h3)] font-medium leading-tight text-foreground">{brandName}</h3>
+              {brandLogo ? (
+                <img src={brandLogo} alt={brandName} className="h-7 w-auto max-w-[10rem] object-contain" />
+              ) : (
+                <>
+                  <div className="flex size-7 shrink-0 items-center justify-center rounded-[0.375rem] bg-foreground text-background">
+                    <BrandIcon className="size-4" strokeWidth={2} aria-hidden />
+                  </div>
+                  <h3 className="text-[length:var(--text-h3)] font-medium leading-tight text-foreground">{brandName}</h3>
+                </>
+              )}
             </div>
             <ul className="flex flex-col gap-3">
               {items.map((item, i) => (

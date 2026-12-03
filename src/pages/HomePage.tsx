@@ -80,7 +80,7 @@ export default function HomePage() {
         <AboutCompareLists
           tag="Warum Oineti"
           title="Herkömmliche Fotos reichen nicht."
-          titleMuted="So verkauft Emre Cavuslu schneller."
+          titleMuted="So verkaufen Sie Ihre Immobilie schneller."
           otherTitle="Standard-Fotos"
           otherItems={[
             "Dunkle und unscharfe Handyfotos",
@@ -89,8 +89,9 @@ export default function HomePage() {
             "Fehlende Luftaufnahmen der Umgebung",
             "Geringes Interesse potenzieller Käufer"
           ]}
-          brandName="Oineti Media"
+          brandName="Oineti Media Solutions"
           brandIcon={Camera}
+          brandLogo="https://storage.googleapis.com/webild/users/user_3FQ53lLs0imSZlI88jfryiabLVJ/uploaded-1796256734590-xng44ezn.png"
           items={[
             "Gestochen scharfe Fotografie und Video",
             "Schnellerer Verkaufserfolg in Perg",
