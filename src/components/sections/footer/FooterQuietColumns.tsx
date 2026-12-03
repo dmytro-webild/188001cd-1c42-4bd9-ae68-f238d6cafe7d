@@ -37,7 +37,13 @@ const FooterQuietColumns = ({
         <div className="flex flex-col gap-4 lg:w-[16rem] lg:shrink-0">
           <div className="flex items-center gap-2.5">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-10 w-auto max-w-[12rem] object-contain" />
+              <img
+                src={logoSrc}
+                alt={brand}
+                loading="lazy"
+                decoding="async"
+                className="h-16 sm:h-20 md:h-24 lg:h-28 w-auto max-w-[18rem] sm:max-w-[22rem] md:max-w-[26rem] object-contain mix-blend-multiply filter contrast-[1.05] brightness-[0.98]"
+              />
             ) : (
               <>
                 <div aria-hidden="true" className="flex size-7 items-center justify-center rounded-[0.5rem] bg-foreground text-background">
