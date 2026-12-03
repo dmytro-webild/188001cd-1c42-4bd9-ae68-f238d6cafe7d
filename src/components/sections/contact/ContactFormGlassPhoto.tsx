@@ -38,8 +38,8 @@ const ContactFormGlassPhoto = ({
   successText = "Thanks. We will be in touch within one working day.",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
-  imageSrc = "https://images.pexels.com/photos/1029757/pexels-photo-1029757.jpeg?auto=compress&w=1200",
-  imageAlt = "",
+  imageSrc = "https://img.b2bpic.net/free-photo/studio-portrait-positive-blond-female-with-photo-camera-with-photo-equipment-background_613910-9363.jpg",
+  imageAlt = "Studio portrait of positive blond female with photo camera with photo equipment on background.",
   className,
 }: ContactFormGlassPhotoProps) => {
   const id = useId();
