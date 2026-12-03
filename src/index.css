@@ -39,8 +39,8 @@
 
   --strand-tint: #ab3fd6;
 
-  --font-heading: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-accent: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 500;
@@ -131,14 +131,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     -webkit-font-smoothing: antialiased;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
