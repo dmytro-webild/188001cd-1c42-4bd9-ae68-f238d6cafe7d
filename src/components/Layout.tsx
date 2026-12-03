@@ -1,0 +1,111 @@
+import { Outlet } from "react-router-dom";
+import NavbarHairline from "@/components/navbars/NavbarHairline";
+import FooterQuietColumns from "@/components/sections/footer/FooterQuietColumns";
+import { Camera } from "lucide-react";
+
+export default function Layout() {
+  return (
+    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="glass" data-pattern="none">
+      <header data-webild-section="Header">
+        <NavbarHairline
+          brand="Oineti Media Solutions"
+          logoIcon={Camera}
+          navItems={[
+            {
+              name: "Leistungen",
+              href: "#services"
+            },
+            {
+              name: "Portfolio",
+              href: "#product"
+            },
+            {
+              name: "Über uns",
+              href: "#about"
+            },
+            {
+              name: "FAQ",
+              href: "#faq"
+            }
+          ]}
+          primaryButton={{
+            text: "Projekt anfragen",
+            href: "#contact"
+          }}
+        />
+      </header>
+      <main className="flex-grow" data-button="default" data-card="glass" data-pattern="none">
+        <Outlet />
+      </main>
+      <footer data-webild-section="Footer" data-section="footer">
+        <FooterQuietColumns
+          brand="Oineti Media Solutions"
+          brandIcon={Camera}
+          description="Hochwertige Immobilienfotos, Videos, Luftaufnahmen und 3D-Rundgänge aus Perg für eine überzeugende Vermarktung."
+          columns={[
+            {
+              title: "Leistungen",
+              items: [
+                {
+                  label: "Immobilienfotografie",
+                  href: "#services"
+                },
+                {
+                  label: "Drohnenaufnahmen",
+                  href: "#services"
+                },
+                {
+                  label: "3D-Rundgänge",
+                  href: "#services"
+                },
+                {
+                  label: "Virtual Staging",
+                  href: "#services"
+                }
+              ]
+            },
+            {
+              title: "Unternehmen",
+              items: [
+                {
+                  label: "Über Emre Cavuslu",
+                  href: "#about"
+                },
+                {
+                  label: "Projekt-Einblicke",
+                  href: "#product"
+                },
+                {
+                  label: "Häufige Fragen",
+                  href: "#faq"
+                },
+                {
+                  label: "Kontakt",
+                  href: "#contact"
+                }
+              ]
+            },
+            {
+              title: "Kontakt",
+              items: [
+                {
+                  label: "Auhof 24, 4320 Perg",
+                  href: "#contact"
+                },
+                {
+                  label: "0676 4641053",
+                  href: "tel:06764641053"
+                },
+                {
+                  label: "info@oineti.com",
+                  href: "mailto:info@oineti.com"
+                }
+              ]
+            }
+          ]}
+          copyright="© 2026 Oineti Media Solutions. Alle Rechte vorbehalten."
+        />
+      </footer>
+    </div>
+  );
+}
