@@ -24,10 +24,10 @@ type HeroBadgeCenteredProps = {
 };
 
 const DEFAULT_IMAGES: HeroImage[] = [
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-1.webp", imageAlt: "Product screen on a laptop" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-3.webp", imageAlt: "Website page on a display" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-4.webp", imageAlt: "App screens side by side" },
-  { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-7.webp", imageAlt: "Dashboard on a screen" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/hight-rise-condominium-office-buildings_1127-3571.jpg", imageAlt: "Hight rise condominium and office buildings" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/royal-dining-room-with-wooden-furniture-chandeliers_114579-2222.jpg", imageAlt: "Royal dining room with wooden furniture and chandeliers" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/smiley-people-getting-ready-photo-shooting_23-2148532561.jpg", imageAlt: "Smiley people getting ready for photo shooting" },
+  { imageSrc: "https://img.b2bpic.net/free-photo/travel-still-life-pack-flat-lay_23-2148837344.jpg", imageAlt: "Travel still life pack flat lay" },
   { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/templates/web-agency-2/shot-8.webp", imageAlt: "Product page in a browser" },
   { imageSrc: "https://storage.googleapis.com/webild/default/templates/web-agency-2/projectnew1.webp", imageAlt: "Project screens on a desk" },
   { imageSrc: "https://storage.googleapis.com/webild/default/templates/web-agency-2/projectnew2.webp", imageAlt: "Website layout in close up" },
