@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #8fb8ff;
-  --primary-cta-text: #050b1d;
-  --secondary-cta: #12151e;
-  --secondary-cta-text: #eef2fb;
-  --background-accent: #8fb8ff;
+  --primary-cta: #0f5476;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #e5e9e4;
+  --secondary-cta-text: #0f120f;
+  --background-accent: #0f5476;
 
-  --background: #090a0e;
-  --foreground: #eef2fb;
-  --card: #0d1018;
+  --background: #f2f4f1;
+  --foreground: #0f120f;
+  --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,22 +25,22 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #0f121b;
-  --muted-foreground: #9aa5c0;
+  --muted: #eaeee9;
+  --muted-foreground: #535a53;
   --accent: var(--background-accent);
-  --accent-foreground: #050b1d;
-  --deep: #040406;
-  --deep-foreground: #eef2fb;
+  --accent-foreground: #ffffff;
+  --deep: #ffffff;
+  --deep-foreground: #0f120f;
   --destructive: #ff6b6b;
   --destructive-foreground: #050605;
-  --border: #1b202d;
+  --border: #d2d8d1;
   --input: #212221;
   --ring: var(--primary-cta);
 
-  --strand-tint: #c79bff;
+  --strand-tint: #ab3fd6;
 
-  --font-heading: "Sora", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-accent: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 500;
@@ -131,14 +131,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     -webkit-font-smoothing: antialiased;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Sora", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
