@@ -73,7 +73,11 @@ const AboutCompareLists = ({
           <div className="kit-card flex flex-col gap-6 p-6 lg:p-8">
             <div className="flex items-center gap-3">
               {brandLogo ? (
-                <img src={brandLogo} alt={brandName} className="h-7 w-auto max-w-[10rem] object-contain" />
+                <img
+                  src={brandLogo}
+                  alt={brandName}
+                  className="h-12 sm:h-14 md:h-16 lg:h-20 w-auto max-w-[16rem] sm:max-w-[20rem] object-contain mix-blend-multiply filter contrast-[1.05] brightness-[0.98]"
+                />
               ) : (
                 <>
                   <div className="flex size-7 shrink-0 items-center justify-center rounded-[0.375rem] bg-foreground text-background">

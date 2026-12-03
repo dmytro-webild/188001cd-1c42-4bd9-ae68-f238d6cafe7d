@@ -21,6 +21,7 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroBadgeCentered" data-webild-section-id="HeroBadgeCentered-1" data-section="hero">
         <HeroBadgeCentered
+          logoSrc="https://storage.googleapis.com/webild/users/user_3FQ53lLs0imSZlI88jfryiabLVJ/uploaded-1796256734590-xng44ezn.png"
           introDelay={1.4}
           badge={{
             label: "Exklusiv",

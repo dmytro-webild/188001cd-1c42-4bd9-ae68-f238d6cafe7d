@@ -62,16 +62,22 @@ const NavbarHairline = ({
         ref={navRef}
         aria-label="Main"
         className={cn(
-          "fixed inset-x-0 top-0 z-50 h-16 border-b border-transparent transition-[opacity,background-color,border-color] duration-700 data-[scrolled=true]:border-foreground/[0.08] data-[scrolled=true]:bg-background/55 data-[scrolled=true]:backdrop-blur-[16px]",
+          "fixed inset-x-0 top-0 z-50 h-20 md:h-24 border-b border-transparent transition-[opacity,background-color,border-color] duration-700 data-[scrolled=true]:border-foreground/[0.08] data-[scrolled=true]:bg-background/55 data-[scrolled=true]:backdrop-blur-[16px]",
           !shown && "opacity-0",
           open && "border-foreground/[0.08] bg-background/55 backdrop-blur-[16px]",
           className,
         )}
       >
         <div className="mx-auto flex h-full w-[var(--container)] items-center justify-between gap-4">
-          <a href="#" className="flex min-w-0 shrink-0 items-center gap-2 lg:flex-1">
+          <a href="#" className="flex min-w-0 shrink-0 items-center gap-2 lg:flex-1 py-1">
             {logoSrc ? (
-              <img src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-8 md:h-9 w-auto max-w-[12rem] object-contain" />
+              <img
+                src={logoSrc}
+                alt={brand}
+                loading="lazy"
+                decoding="async"
+                className="h-14 sm:h-16 md:h-18 lg:h-20 w-auto max-w-[16rem] sm:max-w-[20rem] md:max-w-[24rem] object-contain mix-blend-multiply filter contrast-[1.05] brightness-[0.98] transition-transform duration-300 hover:scale-[1.02]"
+              />
             ) : (
               <>
                 <div className="flex size-6 shrink-0 items-center justify-center rounded-[0.375rem] bg-foreground text-background">
@@ -142,7 +148,7 @@ const NavbarHairline = ({
             animate={{ opacity: 1, y: 0 }}
             exit={reduce ? { opacity: 0 } : { opacity: 0, y: -8 }}
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed inset-x-0 top-16 z-50 min-[94.5rem]:hidden"
+            className="fixed inset-x-0 top-20 md:top-24 z-50 min-[94.5rem]:hidden"
           >
             <div className="kit-card mx-auto mt-2 flex w-[var(--container)] flex-col gap-1 p-4 lg:mr-[calc((100%-var(--container))/2)] lg:w-[22rem]">
               {navItems.map((item, i) => (

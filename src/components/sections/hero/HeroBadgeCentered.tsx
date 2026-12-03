@@ -11,6 +11,7 @@ type Button = { text: string; href: string };
 type HeroImage = { imageSrc: string; imageAlt?: string };
 
 type HeroBadgeCenteredProps = {
+  logoSrc?: string;
   badge?: { label?: string; text: string; href?: string };
   title?: string;
   titleMuted?: string;
@@ -35,6 +36,7 @@ const DEFAULT_IMAGES: HeroImage[] = [
 ];
 
 const HeroBadgeCentered = ({
+  logoSrc,
   badge = { label: "New", text: "Weekly reports for every client", href: "#" },
   title = "Your busywork, running on its own.",
   titleMuted,
@@ -59,6 +61,16 @@ const HeroBadgeCentered = ({
   return (
     <section aria-label={ariaLabel ?? title} className={cn("relative flex flex-col overflow-x-clip", className)}>
       <div className="relative z-10 mx-auto flex w-[min(var(--container),40rem)] flex-col items-center pt-28 text-center lg:pt-32">
+        {logoSrc && (
+          <motion.div {...fade(0)} className="mb-6 flex items-center justify-center">
+            <img
+              src={logoSrc}
+              alt={title}
+              className="h-20 sm:h-24 md:h-28 lg:h-32 w-auto max-w-[20rem] sm:max-w-[24rem] md:max-w-[28rem] object-contain mix-blend-multiply filter contrast-[1.05] brightness-[0.98]"
+            />
+          </motion.div>
+        )}
+
         {badge?.text && (
           <motion.a
             href={badge.href ?? "#"}
