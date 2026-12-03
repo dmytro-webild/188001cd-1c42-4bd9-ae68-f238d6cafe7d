@@ -28,22 +28,22 @@ const DEFAULT_ITEMS: StackedGlassItem[] = [
   {
     title: "Mapped in a week",
     description: "Tell us how the work moves today. We write it down and plan what to fix first.",
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/contact.webp",
-    imageAlt: "Man working on a laptop",
+    imageSrc: "https://img.b2bpic.net/free-photo/young-woman-making-working-out-vlog_23-2149039740.jpg",
+    imageAlt: "Young woman making a working out vlog",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Built around your tools",
     description: "Your CRM, inbox, calendar and books finally share the same facts.",
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/product-design.webp",
-    imageAlt: "Designer sketching layouts",
+    imageSrc: "https://img.b2bpic.net/free-photo/smiling-asian-photographer-adjusting-lighting-lamp-professional-studio_1098-17803.jpg",
+    imageAlt: "Smiling Asian photographer adjusting lighting lamp in professional studio",
     button: { text: "Learn more", href: "#process" },
   },
   {
     title: "Run and looked after",
     description: "Everything keeps running, and we keep an eye on it so nothing quietly breaks.",
-    imageSrc: "https://storage.googleapis.com/webild/default/templates/creative-portfolio/website.webp",
-    imageAlt: "Person at a desk with a big screen",
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-camera-tripod-sandy-beach-camera-with-lens_169016-69898.jpg",
+    imageAlt: "Close up of camera on tripod at sandy beach camera with lens",
     button: { text: "Learn more", href: "#process" },
   },
 ];
